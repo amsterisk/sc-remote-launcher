@@ -1,0 +1,17 @@
+{
+    "id": "com_amsterisk_RemoteLauncher",
+    "name": "Remote Launcher",
+    "version": "0.1.0",
+    "github": "https://github.com/amsterisk/sc-remote-launcher",
+    "tags": ["Utility", "Network"],
+    "minimum-app-version": "1.0.0",
+    "app-version": "1.5.0-beta",
+    "descriptions": {
+        "en_US": "Show whether a remote machine is online and open an SSH, RDP or RustDesk session to it."
+    },
+    "short-descriptions": {
+        "en_US": "Remote online indicator + SSH/RDP/RustDesk launcher"
+    },
+    "description": "Show whether a remote machine is online and open an SSH, RDP or RustDesk session to it.",
+    "short-description": "Remote online indicator + SSH/RDP/RustDesk launcher"
+}
